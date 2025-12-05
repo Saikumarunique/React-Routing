@@ -1,20 +1,20 @@
-import { Route, Routes } from "react-router-dom"
+import React from 'react'
 import Navbar from "./Navbar"
-import Home from "./Home"
-import About from "./About"
 import Contact from "./Contact"
+import About from "./About"
+import Home from "./Home"
+import { Route, Routes } from "react-router-dom"
 
-function App() {
+export default function App() {
   return (
-    <>
+    <div>
+      <h1>Welcome to the Routing</h1>
       <Navbar />
       <Routes>
-        <Route path="/home" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path='/Home' element={<Home />} />
+        <Route path='/About' element={<About />} />
+        <Route path='/Contact' element={<Contact />} />
       </Routes>
-    </>
+    </div>
   )
 }
-
-export default App
